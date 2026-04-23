@@ -1,0 +1,35 @@
+# ── Model weights — too large for GitHub (GBs) ──────────────
+models/
+*.bin
+*.pt
+*.pth
+*.safetensors
+
+# ── Data files — too large ───────────────────────────────────
+data/
+*.csv
+
+# ── Python cache ─────────────────────────────────────────────
+__pycache__/
+*.pyc
+*.pyo
+.ipynb_checkpoints/
+
+# ── Virtual environments ─────────────────────────────────────
+venv/
+.env
+*.egg-info/
+dist/
+build/
+
+# ── OS files ─────────────────────────────────────────────────
+.DS_Store
+Thumbs.db
+
+# ── Jupyter ──────────────────────────────────────────────────
+.jupyter/
+*.ipynb
+
+# ── Keep outputs/ charts and results for README ──────────────
+# outputs/*.png  — KEEP (BLEU charts)
+# outputs/*.csv  — KEEP (results summary)
